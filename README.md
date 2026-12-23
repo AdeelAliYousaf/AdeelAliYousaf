@@ -14,7 +14,7 @@ I'm currently pursuing an MS in Computer Science at the University of Sialkot wh
 
 ## Flagship project
 
-<img src="./assets/ark.svg" width="100%" alt="ARK | Personal AI assistant in development, powered by Rust, Tauri, React and Ollama" />
+<img src="./assets/ark.svg" width="100%" alt="EMI | Personal AI assistant in development, powered by Rust, Tauri, React and Ollama" />
 
 ARK is my personal AI assistant, designed around local intelligence and a voice-first desktop experience. I'm building it to bring conversational AI, system interaction and automation into a single interface.
 
